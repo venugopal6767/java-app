@@ -13,8 +13,6 @@ jobs:
   file-scan:
     needs: checkout
     uses: venugopal6767/Github-actions/.github/workflows/checkoutcode.yml@main
-    with:
-      working-directory: java-app
 
   build-java:
     needs: file-scan
